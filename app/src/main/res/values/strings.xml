@@ -1,3 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">SyncSphere</string>
+    <string name="welcome_heading">Your projects. Your people. One workspace.</string>
+    <string name="welcome_description">SyncSphere brings tasks, milestones, notes, meetings and faculty feedback together for your academic project team, and keeps working even without an internet connection.</string>
+    <string name="get_started">Get Started</string>
+    <string name="login_prompt">Already have an account?</string>
+    <string name="login_action">Log in</string>
+    <string name="coming_soon_message">This feature arrives in a later phase.</string>
 </resources>
