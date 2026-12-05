@@ -1,12 +1,15 @@
 package com.syncsphere.app
 
 import android.os.Bundle
-import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.ui.Modifier
+import com.syncsphere.app.ui.navigation.SyncSphereNavHost
 import com.syncsphere.app.ui.theme.SyncSphereTheme
-import com.syncsphere.app.ui.welcome.WelcomeScreen
 
 class MainActivity : ComponentActivity() {
 
@@ -15,15 +18,13 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             SyncSphereTheme {
-                WelcomeScreen(
-                    onGetStarted = ::showComingSoonMessage,
-                    onLogIn = ::showComingSoonMessage
-                )
+                Surface(
+                    modifier = Modifier.fillMaxSize(),
+                    color = MaterialTheme.colorScheme.background
+                ) {
+                    SyncSphereNavHost()
+                }
             }
         }
-    }
-
-    private fun showComingSoonMessage() {
-        Toast.makeText(this, R.string.coming_soon_message, Toast.LENGTH_SHORT).show()
     }
 }

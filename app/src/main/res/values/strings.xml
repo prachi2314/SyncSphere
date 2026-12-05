@@ -1,10 +1,50 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">SyncSphere</string>
+
+    <!-- Welcome screen (Phase 1) -->
     <string name="welcome_heading">Your projects. Your people. One workspace.</string>
     <string name="welcome_description">SyncSphere brings tasks, milestones, notes, meetings and faculty feedback together for your academic project team, and keeps working even without an internet connection.</string>
     <string name="get_started">Get Started</string>
     <string name="login_prompt">Already have an account?</string>
     <string name="login_action">Log in</string>
-    <string name="coming_soon_message">This feature arrives in a later phase.</string>
+
+    <!-- Shared -->
+    <string name="back">Back</string>
+    <string name="show">Show</string>
+    <string name="hide">Hide</string>
+    <string name="show_password">Show password</string>
+    <string name="hide_password">Hide password</string>
+    <string name="label_full_name">Full name</string>
+    <string name="label_email">Email</string>
+    <string name="label_password">Password</string>
+    <string name="label_confirm_password">Confirm password</string>
+    <string name="password_helper">Use at least 8 characters.</string>
+    <string name="demo_mode_notice">Preview only: authentication is not connected yet. No account is created and nothing is saved.</string>
+    <string name="auth_not_connected_message">Authentication will be connected in a future phase.</string>
+
+    <!-- Login screen -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_description">Log in to continue with your project workspaces.</string>
+    <string name="login_button">Log in</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="forgot_password_message">Password reset will be available in a future phase.</string>
+    <string name="signup_prompt">Don’t have an account?</string>
+    <string name="signup_action">Sign Up</string>
+
+    <!-- Sign Up screen -->
+    <string name="signup_title">Create your account</string>
+    <string name="signup_description">Join SyncSphere to manage your academic projects with your team.</string>
+    <string name="terms_checkbox">I agree to the Terms and Conditions</string>
+    <string name="create_account_button">Create Account</string>
+
+    <!-- Validation errors -->
+    <string name="error_name_empty">Please enter your full name.</string>
+    <string name="error_email_empty">Please enter your email address.</string>
+    <string name="error_email_invalid">Enter a valid email address, like name@example.com.</string>
+    <string name="error_password_empty">Please enter your password.</string>
+    <string name="error_password_too_short">Password must be at least 8 characters.</string>
+    <string name="error_confirm_empty">Please confirm your password.</string>
+    <string name="error_password_mismatch">Passwords do not match.</string>
+    <string name="error_terms_not_accepted">You must accept the Terms and Conditions to continue.</string>
 </resources>
