@@ -23,6 +23,7 @@ fun CustomTextField(
     modifier: Modifier = Modifier,
     errorMessage: String? = null,
     helperText: String? = null,
+    enabled: Boolean = true,
     keyboardOptions: KeyboardOptions = KeyboardOptions.Default,
     keyboardActions: KeyboardActions = KeyboardActions.Default,
     visualTransformation: VisualTransformation = VisualTransformation.None,
@@ -34,6 +35,7 @@ fun CustomTextField(
         value = value,
         onValueChange = onValueChange,
         modifier = modifier.fillMaxWidth(),
+        enabled = enabled,
         label = { Text(text = label) },
         isError = errorMessage != null,
         supportingText = if (supportingMessage != null) {

@@ -34,3 +34,5 @@ google-services.json
 
 # Android profiling
 *.hprof
+
+app/google-services.json

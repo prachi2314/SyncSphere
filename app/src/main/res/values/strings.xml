@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">SyncSphere</string>
+    <string name="loading">Loading</string>
 
-    <!-- Welcome screen (Phase 1) -->
+    <!-- Welcome screen -->
     <string name="welcome_heading">Your projects. Your people. One workspace.</string>
     <string name="welcome_description">SyncSphere brings tasks, milestones, notes, meetings and faculty feedback together for your academic project team, and keeps working even without an internet connection.</string>
     <string name="get_started">Get Started</string>
@@ -20,25 +21,33 @@
     <string name="label_password">Password</string>
     <string name="label_confirm_password">Confirm password</string>
     <string name="password_helper">Use at least 8 characters.</string>
-    <string name="demo_mode_notice">Preview only: authentication is not connected yet. No account is created and nothing is saved.</string>
-    <string name="auth_not_connected_message">Authentication will be connected in a future phase.</string>
 
-    <!-- Login screen -->
+    <!-- Login -->
     <string name="login_title">Welcome back</string>
     <string name="login_description">Log in to continue with your project workspaces.</string>
     <string name="login_button">Log in</string>
     <string name="forgot_password">Forgot password?</string>
-    <string name="forgot_password_message">Password reset will be available in a future phase.</string>
     <string name="signup_prompt">Don’t have an account?</string>
     <string name="signup_action">Sign Up</string>
 
-    <!-- Sign Up screen -->
+    <!-- Sign Up -->
     <string name="signup_title">Create your account</string>
     <string name="signup_description">Join SyncSphere to manage your academic projects with your team.</string>
     <string name="terms_checkbox">I agree to the Terms and Conditions</string>
     <string name="create_account_button">Create Account</string>
 
-    <!-- Validation errors -->
+    <!-- Forgot password -->
+    <string name="forgot_title">Reset your password</string>
+    <string name="forgot_description">Enter the email you signed up with and we’ll send you a link to reset your password.</string>
+    <string name="send_reset_link">Send reset link</string>
+    <string name="reset_link_sent">If an account exists for this email, a reset link is on its way. Check your inbox and spam folder.</string>
+
+    <!-- Home placeholder -->
+    <string name="home_welcome">Welcome to SyncSphere</string>
+    <string name="home_signed_in_as">Signed in as %1$s</string>
+    <string name="logout">Log out</string>
+
+    <!-- Form validation errors -->
     <string name="error_name_empty">Please enter your full name.</string>
     <string name="error_email_empty">Please enter your email address.</string>
     <string name="error_email_invalid">Enter a valid email address, like name@example.com.</string>
@@ -47,4 +56,13 @@
     <string name="error_confirm_empty">Please confirm your password.</string>
     <string name="error_password_mismatch">Passwords do not match.</string>
     <string name="error_terms_not_accepted">You must accept the Terms and Conditions to continue.</string>
+
+    <!-- Firebase / network errors -->
+    <string name="auth_error_wrong_credentials">Incorrect email or password. Please try again.</string>
+    <string name="auth_error_email_in_use">An account with this email already exists. Try logging in instead.</string>
+    <string name="auth_error_weak_password">Please choose a stronger password.</string>
+    <string name="auth_error_user_disabled">This account has been disabled.</string>
+    <string name="auth_error_network">No internet connection. Check your network and try again.</string>
+    <string name="auth_error_too_many_requests">Too many attempts. Please wait a few minutes and try again.</string>
+    <string name="auth_error_unknown">Something went wrong. Please try again.</string>
 </resources>

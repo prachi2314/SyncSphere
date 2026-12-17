@@ -28,6 +28,7 @@ fun PasswordTextField(
     modifier: Modifier = Modifier,
     errorMessage: String? = null,
     helperText: String? = null,
+    enabled: Boolean = true,
     imeAction: ImeAction = ImeAction.Next,
     keyboardActions: KeyboardActions = KeyboardActions.Default
 ) {
@@ -44,6 +45,7 @@ fun PasswordTextField(
         modifier = modifier,
         errorMessage = errorMessage,
         helperText = helperText,
+        enabled = enabled,
         keyboardOptions = KeyboardOptions(
             keyboardType = KeyboardType.Password,
             imeAction = imeAction
@@ -57,6 +59,7 @@ fun PasswordTextField(
         trailingContent = {
             TextButton(
                 onClick = { passwordVisible = !passwordVisible },
+                enabled = enabled,
                 modifier = Modifier.semantics { contentDescription = toggleDescription }
             ) {
                 Text(
